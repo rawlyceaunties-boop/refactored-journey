@@ -1,0 +1,17 @@
+{
+  "version": "0.3-IP0.0",
+  "assets": [
+    {
+      "id": "svg-logo",
+      "path": "assets/svg/ip-logo.svg",
+      "format": "svg",
+      "animated": false
+    },
+    {
+      "id": "svg-ad-pqc",
+      "path": "assets/svg/web-ad-pqc.svg",
+      "format": "svg",
+      "animated": false
+    }
+  ]
+}
