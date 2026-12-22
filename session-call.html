@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Session Services Call — IP0.0</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-fsm-state="IP_SERVICES">
+  <header class="topbar">
+    <div class="brand">
+      <strong>IP0.0 Session Intake</strong>
+      <small>PQC Advisory, Architecture &amp; Deployment Call Form</small>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Portal</a>
+      <a href="testimonials.html">Evidence &amp; Job Cards</a>
+      <a href="session-call.html" class="active">Session Call</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section narrow">
+      <h1>Book a Technical Session Call</h1>
+      <p>Submit your scope, preferred currency (KES / USD), and compliance context.</p>
+      <form id="session-call-form" class="card form-grid">
+        <label>
+          Full Name / Organization
+          <input type="text" name="client_name" required placeholder="e.g. Jahkims Fire Appliances Ltd" />
+        </label>
+        <label>
+          Email Address
+          <input type="email" name="email" required placeholder="rawlyceaunties@gmail.com" />
+        </label>
+        <label>
+          Location / Hub
+          <select name="location">
+            <option value="Nairobi, Kenya">Nairobi, Kenya</option>
+            <option value="Mombasa, Kenya">Mombasa, Kenya</option>
+            <option value="East Africa (Remote)">East Africa (Remote)</option>
+          </select>
+        </label>
+        <label>
+          Primary PQC / Service Track
+          <select id="service-select" name="service_id"></select>
+        </label>
+        <label>
+          Budget Posture
+          <select name="pricing_mode">
+            <option value="Negotiable (KES)">Negotiable (KES)</option>
+            <option value="Negotiable (USD)">Negotiable (USD)</option>
+            <option value="Retainer / Milestone">Retainer / Milestone</option>
+          </select>
+        </label>
+        <label>
+          Brief &amp; Target Job Card Reference
+          <textarea name="notes" rows="4" placeholder="Describe target systems, FSM state, or compliance checks..."></textarea>
+        </label>
+        <button type="submit" class="btn primary">Generate Session Payload (JSON)</button>
+      </form>
+      <pre id="session-output" class="code-box" hidden></pre>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
