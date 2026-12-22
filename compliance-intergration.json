@@ -1,0 +1,21 @@
+{
+  "version": "0.3-IP0.0",
+  "integrations": {
+    "comms": [
+      "email_relay",
+      "session_call_json"
+    ],
+    "payments": [
+      "mpesa_daraja_planned",
+      "negotiable_invoice_ea"
+    ],
+    "social": [
+      "github_releases",
+      "cloudflare_pages"
+    ],
+    "gov_rails": [
+      "kra_itax_ref",
+      "ecitizen_ref"
+    ]
+  }
+}
