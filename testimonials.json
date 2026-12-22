@@ -1,0 +1,19 @@
+{
+  "version": "0.3-IP0.0",
+  "records": [
+    {
+      "job_card_id": "JC-IP-001",
+      "client": "IP-TOTAL-WEBSITE-FSM v0.3",
+      "status": "COMPLETED",
+      "quote": "Unified 7-state FSM blueprint and 9-domain menu roll-up verified.",
+      "evidence_ref": "IP_v0.3_Combined_Dashboard_Architecture_Relay.pdf"
+    },
+    {
+      "job_card_id": "JC-JFA-004",
+      "client": "Jahkims Fire Appliances Ltd (Mombasa)",
+      "status": "ACTIVE",
+      "quote": "Storefront asset mapping and negotiable catalog schema in rollout.",
+      "evidence_ref": "ip-jfa-proposal-package.zip"
+    }
+  ]
+}
